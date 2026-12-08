@@ -1,0 +1,29 @@
+let score = 90;
+let studentName = "Nusrat";
+let isPassed = true;
+let emptyValue;
+
+console.log(typeof score);       // "number"
+console.log(typeof studentName); // "string"
+console.log(typeof isPassed);    // "boolean"
+console.log(typeof emptyValue);  // "undefined"
+console.log(typeof null);        // "object"
+
+
+
+
+console.log(10 + 5);  // 15
+console.log(10 - 5);  // 5
+console.log(10 * 5);  // 50
+console.log(10 / 5);  // 2
+console.log(10 % 3);  // 1
+console.log(2 ** 3);  // 8
+
+let x = 10;
+x += 5;
+console.log(x);       // 15
+
+console.log(5 === 5);   // true
+console.log(5 === "5"); // false
+console.log(5 > 3 && 8 > 2); // true
+console.log(!false);
